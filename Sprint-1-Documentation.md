@@ -1,3 +1,5 @@
+The original, up-to-date, document lives on google drive, and so this might not be entirely up-to-date.
+
 **Sprint goal:** Articulate what should be delivered at the end of the Sprint.
 
 **Product log:** This is the log of all tasks and features.
