@@ -29,4 +29,5 @@
 | --- | --- | --- | --- | --- |
 | [Meeting 1 (Bogdan)](https://drive.google.com/file/d/1YBCYBmA7Mfgno0BrhTZ81xMRSRltZJqA/view?usp=sharing) | 10/20 | Getting the right dataset is going to be a big challenge |
 | Meeting 1 (Rogen) | 10/26 | Size of the dataset is going to be a problem.
-| [Meet 2(Bogdan)](https://drive.google.com/file/d/1ZIo9kRkDdJjJYJAslqMW9DuAXd6bTgGU/view?usp=sharing) | 10/27 | Got dataset, and need a way to find the time of day that the photo was taken.
+| [Meeting 2 (Bogdan)](https://drive.google.com/file/d/1ZIo9kRkDdJjJYJAslqMW9DuAXd6bTgGU/view?usp=sharing) | 10/27 | Got dataset, and need a way to find the time of day that the photo was taken.
+| Meeting 2 (Rogen) | 11/02
