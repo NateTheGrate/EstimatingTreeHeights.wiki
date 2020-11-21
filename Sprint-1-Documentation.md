@@ -6,6 +6,8 @@
 
 **Scrum record:** A sentence or two recording each member&#39;s accomplishments, concerns, and roadblocks since last scrum meeting.
 
+# Sprint Info
+
 **Sprint goals:**
 
 - Acquire dataset
@@ -44,3 +46,8 @@
 | Extra meeting | 11/16 | Clarified sprint tasks and made goals for presentation. | Got better idea on what to accomplish for sprint | Clarified sprint goals, clarified presentation |
 | Meeting 5 (bogdan) | 11/17 | Resolution of images for nn is very low which may be a problem. Potential solution is to use multiple classes of objects for an image to be. | Images of trees were very pixelated making it hard to collect data. Bogdan discusses potential ways around this. | Talked about resolution challenges, Bogdan assured us that this was somewhat normal and our methods would work anyway |
 | Extra meeting | 11/19 | Completed nn for identifying trees | Tree identification is flawed but working. | Tree canopies are found in image with some small noise from bushes |
+
+
+# Sprint 1 Review
+
+Overall, we would consider Sprint 1 to be a great success. Our goals for this sprint changed many times throughout the term. When we were given this project we had very little knowledge about machine learning or forestry, so coming up with proper goals with this lack of knowledge was difficult. Our first idea was to be able to identify the coordinates of the trees in a given image in our first sprint, but this led to some complications. Due to the lack of pre-existing code and the difficulty this would be for a machine learning algorithm we determined that this goal would be unrealistic within the time frame. Instead we decided to change our goal to focus firstly on the research of tree identification and machine learning, as well as smaller identification goals. Our sprint goal was now to develop a program that can split an image into blocks and identify if a tree was in this block. This identification would be rudimentary at best for now as we need more time to develop our neural network and program. We were able to accomplish this goal within the allotted time. 
